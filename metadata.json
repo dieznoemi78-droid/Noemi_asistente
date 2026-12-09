@@ -1,0 +1,6 @@
+{
+  "name": "Ágora — Asistente Virtual Modular",
+  "description": "Asistente virtual personalizable con soporte para Ollama, Hermes (API externa), comandos de voz, modo oscuro, sistema de plugins y panel de control avanzado.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
